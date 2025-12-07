@@ -1,0 +1,12 @@
+{
+  "newsApp": "News App",
+  "goToHome": "Go To Home",
+  "theme": "Theme",
+  "dark": "Dark",
+  "light": "Light",
+  "locale": "Locale",
+  "english": "English",
+  "arabic": "Arabic",
+  "home": "home",
+  "homeGreeting": "Good Morning\n Here is some news for you"
+}
